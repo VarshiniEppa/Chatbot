@@ -1,0 +1,62 @@
+[
+  {
+    "question": "What is Python?",
+    "answer": "Python is a high-level, interpreted programming language known for its simple and readable syntax."
+  },
+  {
+    "question": "What are the main features of Python?",
+    "answer": "Python is easy to learn, interpreted, dynamically typed, portable, and supports object-oriented and other programming styles."
+  },
+  {
+    "question": "What are Python data types?",
+    "answer": "Common Python data types include int, float, str, bool, list, tuple, set, and dict."
+  },
+  {
+    "question": "What is a list in Python?",
+    "answer": "A list is an ordered, changeable collection that can store multiple values. Lists are written using square brackets."
+  },
+  {
+    "question": "What is a tuple in Python?",
+    "answer": "A tuple is an ordered collection that cannot be changed after it is created. Tuples are written using parentheses."
+  },
+  {
+    "question": "What is the difference between a list and a tuple?",
+    "answer": "A list is mutable, which means it can be changed. A tuple is immutable, which means it cannot be changed after creation."
+  },
+  {
+    "question": "What is a dictionary in Python?",
+    "answer": "A dictionary stores data as key-value pairs. It is written using curly braces."
+  },
+  {
+    "question": "What is a function in Python?",
+    "answer": "A function is a reusable block of code that performs a specific task. It is defined using the def keyword."
+  },
+  {
+    "question": "What is object-oriented programming?",
+    "answer": "Object-oriented programming is a programming approach based on classes and objects. Its common concepts include encapsulation, inheritance, polymorphism, and abstraction."
+  },
+  {
+    "question": "What is a class in Python?",
+    "answer": "A class is a blueprint for creating objects. It defines the data and methods that its objects can use."
+  },
+  {
+    "question": "What is an object in Python?",
+    "answer": "An object is an instance of a class. It can contain data and use the methods defined by its class."
+  },
+  {
+    "question": "What is exception handling?",
+    "answer": "Exception handling manages runtime errors using statements such as try, except, else, and finally."
+  },
+  {
+    "question": "What is a loop in Python?",
+    "answer": "A loop repeats a block of code. Python provides for loops and while loops."
+  },
+  {
+    "question": "What is a module in Python?",
+    "answer": "A module is a Python file containing reusable code, such as functions, classes, and variables, that can be imported into another program."
+  },
+  {
+    "question": "How do I install Python packages?",
+    "answer": "You can install Python packages using pip. For example, run: python -m pip install package_name"
+  }
+]
